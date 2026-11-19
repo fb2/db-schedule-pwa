@@ -61,7 +61,8 @@ PAST_EVENT_RECAP_RE = re.compile(
     r"earlier today|earlier this (?:week|month)|this morning|"
     r"came together|"
     r"raises? rm|raising (?:an impressive )?rm|"
-    r"gathered (?:at|for)|recently for a|celebration lunch"
+    r"gathered (?:at|for)|recently for a|celebration lunch|"
+    r"competition opened|has turned|launching ceremony was"
     r")\b|"
     r"(颁奖典礼)",
     re.I,
@@ -108,12 +109,21 @@ FOOD_HINTS = re.compile(
     re.I,
 )
 OPENING_HINTS = re.compile(
-    r"\b(open(?:ed|ing)|now open|new cafe|new restaurant|launches?|first store|grand opening)\b|"
+    r"\b("
+    r"now open|newly opened|just opened|recently opened|officially opened|"
+    r"soft[- ]opening|grand opening|"
+    r"has opened|have opened|"
+    r"opened (?:its|a|the)|"
+    r"new (?:cafe|café|restaurant|outlet|stall|bakery)|"
+    r"first (?:store|outlet|branch)|"
+    r"launches?|opening soon|reopens?|"
+    r"opens\b"
+    r")\b|"
     r"(开幕|新开|开张)",
     re.I,
 )
 REVIEW_HINTS = re.compile(
-    r"\b(best|must[- ]try|must[- ]visit|review|guide|spots?|edition|worth|favourite|favorite)\b|"
+    r"\b(best|must[- ]try|must[- ]visit|review|guide|spots?|edition|worth|favourite|favorite|michelin(?:\s+guide|\s+selection))\b|"
     r"(必比登|米其林|推荐|必吃|推介|值得)",
     re.I,
 )
@@ -273,7 +283,8 @@ INDUSTRY_HARD_RE = re.compile(
     r"conference\s+for\s+professionals|professional\s+conference|"
     r"corporate\s+(?:summit|expo|convention)|"
     r"pihex|penang\s+international\s+halal|"
-    r"business\s+awards?|pearl\s+global"
+    r"business\s+awards?|pearl\s+global|"
+    r"business\s+events\s+professionals|travel\s+exchange"
     r")\b|"
     r"(清真工业|工业展|贸易展|珍珠全球商业奖)",
     re.I,
@@ -859,7 +870,15 @@ def parse_rss_items(
         if kind == "food":
             if NOISE_FOOD.search(blob) and not FOOD_HINTS.search(blob):
                 continue
-            item_kind = classify_food_kind(title, description, default_kind="food")
+            # The food feed is for openings. Reviews can move to Worth revisiting.
+            # News that is neither (celebrity visits, trade totals, finished upgrades)
+            # is not a planning item.
+            if OPENING_HINTS.search(blob):
+                item_kind = "food"
+            elif REVIEW_HINTS.search(blob):
+                item_kind = "revisit"
+            else:
+                continue
         elif kind == "revisit":
             if NOISE_FOOD.search(blob) and not (FOOD_HINTS.search(blob) or REVIEW_HINTS.search(blob)):
                 continue

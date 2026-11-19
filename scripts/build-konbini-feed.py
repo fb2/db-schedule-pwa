@@ -334,6 +334,8 @@ PHRASE_TRANSLATIONS = {
     "なとり": "Natori",
     "明治": "Meiji",
     "ローソン標準価格": "Lawson standard price",
+    "北海道産牛乳": "Hokkaido milk",
+    "牛乳": "milk",
     "北海道産": "Hokkaido-grown",
     "北海道": "Hokkaido",
     "東北": "Tohoku",
@@ -1645,6 +1647,194 @@ PRODUCT_SPECIFIC_TITLES = {
     "おむすび２個入り わかめ・とり五目": "Wakame and chicken-gomoku rice balls, 2 pieces",
     "塩だれ仕立ての長禅寺菜炒飯おむすび": "Chozenji-na fried-rice ball with salt sauce",
     "甘辛仕立てのエビチリチャーハン＆塩焼きそば": "Sweet-spicy shrimp-chili fried rice and salt yakisoba",
+    # Week of 2026-11-19. Exact titles so glossary leftovers cannot stand in for the product.
+    "Uchi Café×八天堂 とろ〜りカスタードタルト": "Uchi Café × Hattendo melting custard tart",
+    "Uchi Café×八天堂 クロッカンシュー とろけるカスタード": "Uchi Café × Hattendo melting-custard croissant-chou",
+    "【北海道】函館あじさい監修 塩ラーメン": "Hakodate Ajisai supervised salt ramen",
+    "Afternoon Tea監修 シャインマスカット香るジャスミンティー 600ml": "Afternoon Tea Shine Muscat jasmine tea 600ml",
+    "Afternoon Tea監修 チャイティーラテ": "Afternoon Tea chai tea latte",
+    "Afternoon Tea監修 芳醇なアールグレイ紅茶クッキー": "Afternoon Tea aromatic Earl Grey tea cookies",
+    "TVアニメ『多聞くん今どっち！？』トレーディングアクリルスタンド ホワイト×フラワーver.": (
+        "Tahoku-kun Which Way!? acrylic stand, white × flower"
+    ),
+    "TVアニメ『多聞くん今どっち！？』トレーディングハート缶バッジ ホワイト×フラワーver.": (
+        "Tahoku-kun Which Way!? heart can badge, white × flower"
+    ),
+    "おにぎり浅草宿六監修 5種具材の生姜醤油煮浸し": "Asakusa Yadoroku ginger-soy simmered rice ball",
+    "おにぎり浅草宿六監修 こだわり味噌の豚汁": "Asakusa Yadoroku tonjiru rice ball",
+    "ロメスパバルボア監修 ペペロンチーノ": "Romespa Balboa peperoncino pasta",
+    "ロメスパバルボア監修 ミートソース": "Romespa Balboa meat-sauce pasta",
+    "ドライブイン鳥監修 鳥めしおむすび": "Drive-in Tori chicken-rice ball",
+    "【ファミマオンライン限定】刀剣乱舞ONLINE んまほっぺ ミニアクリルスタンドVol.15 コンプリートセット": (
+        "Touken Ranbu Nmahoppe mini acrylic stands Vol. 15 set"
+    ),
+    "お餅で巻いたもち食感ロール 抹茶&つぶあん 3個入": "Mochi-wrapped matcha and chunky-anko roll, 3 pieces",
+    "【九州】生パスタ 明太クリーム": "Kyushu fresh mentaiko-cream pasta",
+    "【北海道・東北・関東】ピーチミルク": "Peach milk drink",
+    "【東京都の一部・神奈川県の一部】グリル野菜とパスタ 雑穀のサラダ": "Grilled vegetable and pasta mixed-grain salad",
+    "【東北の一部・関東】全粒粉サンド チキン&きんぴらごぼう": "Whole-wheat chicken and kinpira-burdock sandwich",
+    "【関東】パクっとデリ 小さなお好み焼き": "Pakutto Deli mini okonomiyaki",
+    "【関東】全粒粉サンド サーモン&パストラミポーク": "Whole-wheat salmon and pastrami-pork sandwich",
+    "【関東の一部】具だくさん！炙り焼鶏つくね（つくば鶏使用）": "Grilled Tsukuba-chicken tsukune with lots of fillings",
+    "ねぎ香る旨辛ソース 大盛海老チリ": "Large shrimp chili with green-onion sauce",
+    "コク旨仕立てのたまごマカロニサラダ": "Rich egg macaroni salad",
+    "和風玉ねぎソースの鶏から揚げ弁当": "Japanese-style onion-sauce karaage bento",
+    "塩バターパン（ミルククリーム）": "Salted-butter bread with milk cream",
+    "増量 鉄板手焼きの豚玉お好み焼": "Bonus-size teppan pork-and-egg okonomiyaki",
+    "4種のチーズととろっと卵黄ソースカルボごはん": "Four-cheese carbonara rice with runny egg yolk",
+    "【ファミマオンライン】刀剣乱舞ONLINE んまほっぺ マスコットぬいぐるみ": "Touken Ranbu Nmahoppe mascot plush, Famima Online",
+    "たんぱく質12.2gねぎ塩チキン&キャベツ": "Green-onion salt chicken and cabbage, 12.2g protein",
+    "ねぎ塩豚タン重（麦入りごはん）": "Green-onion salt pork-tongue bowl, barley rice",
+    "ホット ライオンコーヒー 香るバニラマカダミアカフェオレ 480ml": "Hot Lion Coffee vanilla-macadamia café au lait 480ml",
+    "ホット ライオンコーヒー 香るバニラマカダミアブラック 480ml": "Hot Lion Coffee vanilla-macadamia black 480ml",
+    "冬ショコラ": "Winter chocolate dessert",
+    "刀剣乱舞ONLINE んまほっぺ ミニアクリルスタンドVol.15": "Touken Ranbu Nmahoppe mini acrylic stand Vol. 15",
+    "刀剣乱舞ONLINE んまほっぺ マスコットぬいぐるみ": "Touken Ranbu Nmahoppe mascot plush",
+    "6種具材入り 鶏つくねの和風生姜スープ": "Chicken tsukune Japanese-style ginger soup, 6 ingredients",
+    "ふわっとえび塩味": "Light shrimp-salt snack",
+    "不二家 LOOK ねっちり焼き芋 アイスモナカ 紅はるか使用": "Fujiya LOOK baked sweet-potato ice monaka, Beniharuka",
+    "北海道産牛乳使用 鈴カステラ 50%以上増量": "Suzu castella with Hokkaido milk, 50% bonus size",
+    "医食同源 スパンマスク グレーカラー(増量)": "Ishokudogen gray spun mask, bonus size",
+    "盛りすぎ!具!おにぎり ポーク玉子(シーチキン®マヨネーズ)": "Overflowing pork-and-egg rice ball, Sea Chicken mayo",
+    "背脂にんにく豚チャーハン": "Back-fat garlic pork fried rice",
+    "おおきなおむすび 枝豆としゃけ": "Large rice ball, edamame and salmon",
+    "おおきなおむすび 辛子明太ツナマヨネーズ": "Large rice ball, spicy mentaiko tuna mayo",
+    "ふんわり玉子のとん玉丼（甘辛醤油仕立て）": "Fluffy-egg pork-and-egg rice bowl, sweet-savory soy",
+    "ぷちもち食感！もち麦おむすび 梅わかめ": "Chewy mochi-barley rice ball, plum and wakame",
+    "ぷちもち食感！もち麦おむすび ３種きのこ": "Chewy mochi-barley rice ball, three mushrooms",
+    "ガラスープの旨み 肉あんかけチャーハン": "Meat ankake fried rice with chicken-broth savor",
+    "チキン南蛮＆スタミナ豚焼肉弁当": "Chicken nanban and pork yakiniku bento",
+    "味付のりおにぎり 明太子マヨネーズ": "Seasoned-nori rice ball, mentaiko mayonnaise",
+    "大きなおむすび ツナマヨネーズおかか藤五郎梅": "Large rice ball, tuna mayo, bonito and Togoro ume",
+    "天タレまぶしおむすび": "Tempura-sauce tossed rice ball",
+    "寿司おむすび梅しそたくあん": "Sushi rice ball, plum, shiso and pickled daikon",
+    "弁当おむすび かつ丼": "Bento rice ball, pork cutlet bowl",
+    "弁当おむすび ねぎ塩豚カルビもち麦使用": "Bento rice ball, green-onion salt pork kalbi",
+    "手巻おにぎり おかか": "Hand-rolled rice ball, bonito flakes",
+    "手巻おにぎり ピリ辛高菜": "Hand-rolled rice ball, spicy takana greens",
+    "手巻おにぎり 海老マヨネーズ": "Hand-rolled rice ball, shrimp mayonnaise",
+    "手巻おにぎり 炭火牛焼肉": "Hand-rolled rice ball, charcoal-grilled beef",
+    "手巻おにぎり 鶏そぼろ": "Hand-rolled rice ball, chicken soboro",
+    "海老天と舞茸かき揚げの天丼": "Shrimp and maitake kakiage tendon",
+    "焼きさば御飯（もち麦）": "Grilled mackerel rice with mochi barley",
+    "５種おかずのミニ明太海苔弁当（もち麦）": "Mini mentaiko-nori bento, five sides, mochi barley",
+    "やみつき旨辛チキンロール": "Savory-spicy chicken roll",
+    "スモークサーモン＆クリームチーズサンド": "Smoked salmon and cream cheese sandwich",
+    "北海道産きたあかり使用 ハムポテトロール": "Ham and Kitaakari potato roll",
+    "盛りすぎ!だしポン酢仕立てオクラとめかぶのネバネバご飯(もち麦入りご飯)": (
+        "Overflowing okra and mekabu rice with dashi ponzu"
+    ),
+    "盛りすぎ!塩焼そば": "Overflowing salt yakisoba",
+    "にふぉるめーしょん僕のヒーローアカデミアウエハース6": "Niformation My Hero Academia wafers 6",
+    "エニマイくじ メゾピアノ": "Enimai kuji Mezzo Piano lottery",
+    "マイメロディ ≠ME アクリルネームバッジ": "My Melody ≠ME acrylic name badge",
+    "もちどー ブラック": "Mochido Black mochi donut",
+    "6層の濃厚オペラケーキ～ヘーゼルナッツ塩キャラメル～": "Six-layer opera cake, hazelnut salted caramel",
+    "【四国】ホットサンド ベーコンのパニーニ": "Bacon panini hot sandwich",
+    "たんぱく質が摂れる！カニカマとたまごのサラダ": "Crab-stick and egg protein salad",
+    "ふんわりベーコンエッグ": "Fluffy bacon-and-egg bread",
+    "キンパ ツナキムチ": "Tuna kimchi kimbap",
+    "一番だしを使用した 冬瓜と厚揚げの煮びたし": "Winter melon and fried tofu in ichiban dashi",
+    "韓国コチュジャン使用旨辛スープのキムチ鍋": "Kimchi hot pot with Korean gochujang broth",
+    "TVアニメ 忍たま乱太郎 カスタムチャームビスケットの段": "Nintama Rantaro custom-charm biscuits",
+    "ころじゃが（ハーブソルト味）": "Korojaga herb-salt potato snack",
+    "ふっくらお揚げきつねうどん": "Plump fried-tofu kitsune udon",
+    "サンリオ当りくじ「キキ＆ララ当りくじ」": "Sanrio Kiki and Lala prize lottery",
+    "トルティーヤ ケバブ風チキンとタコス風ミート": "Tortilla, kebab-style chicken and taco-style meat",
+    "パンどろぼう エコバッグ": "Pan Dorobo eco bag",
+    "パンどろぼう レイヤーアクリルキーホルダー": "Pan Dorobo layered acrylic keychain",
+    "ピクミンお手伝いスタンドクリップ": "Pikmin helper stand clip",
+    "完全メシ辛味噌油そば": "Kanzenmeshi spicy miso abura soba",
+    "森永製菓 ティラミスアイス": "Morinaga tiramisu ice cream",
+    "赤城 バンホーテンミルクココアサンド": "Akagi Van Houten milk-cocoa ice cream sandwich",
+    "首里そば": "Shuri soba",
+    "こんがりチーズのベーコンマヨネーズ": "Toasted-cheese bacon-mayonnaise bun",
+    "しらすと小松菜のお浸し": "Whitebait and komatsuna ohitashi",
+    "ほろ苦仕立ての焦がしキャラメルソースとふわふわパンケーキ": "Fluffy pancakes with bittersweet burnt-caramel sauce",
+    "もっちりとした白いたい焼き 北海道産生クリーム入りカスタード": "Chewy white taiyaki, Hokkaido fresh-cream custard",
+    "イノウエ ヘップリング細黒8本(増量)": "Inoue thin black hair rings, 8 pieces, bonus size",
+    "キンパセット チーズキンパ&チャプチェ風はるさめ": "Cheese kimbap and japchae-style glass-noodle set",
+    "チーズとボロネーゼのパン": "Cheese and Bolognese bread",
+    "ブラックパンケーキ 2個入": "Black pancakes, 2 pieces",
+    "ブラックベーコンエピ": "Black bacon epi bread",
+    "ベンド リザーブ": "Bend Reserve California red wine 750ml",
+    "ホワイトチョコがけバウムクーヘン": "Baumkuchen coated in white chocolate",
+    "ホワイトチョコフィナンシェ": "White-chocolate financier",
+    "ミニアスパラガス 50%以上増量": "Mini asparagus snack, 50% bonus size",
+    "メロンソーダ風味サクパチチョコ": "Melon-soda crisp chocolate",
+    "伊澤 頭巻きに最適 ロングタオル ブラック 増量": "Izawa long black hair towel, bonus size",
+    "国産さつま芋使用 さつま芋けんぴ 50%増量": "Domestic sweet-potato kenpi, 50% bonus size",
+    "明治 ラムネアップ ザハード": "Meiji Ramune Up The Hard candy",
+    "東進 今治ブランド付き 抗ウイルス加工付き ボーダー ブルーホワイト タオル 増量": (
+        "Toshin Imabari antiviral border towel, blue and white"
+    ),
+    "濃すぎ 超特濃アップル": "Nosugi extra-concentrated apple drink",
+    "濃すぎ 超特濃グレープ": "Nosugi extra-concentrated grape drink",
+    "濃すぎ 飲むおだし": "Nosugi drinkable dashi",
+    "生フレンチクルーラー 4個入": "Fresh French crullers, 4 pieces",
+    "盛りすぎ!ツナたまごサンド": "Overflowing tuna and egg sandwich",
+    "背徳の旨辛 チーズミートクリーム": "Savory-spicy cheese and meat-sauce cream pasta",
+    "えんがわの寿司": "Engawa sushi",
+    "おはようパーソナリティ古川昌希です 番組応援 相盛おむすび": "Ohayo Personality Furukawa radio-show rice ball",
+    "のり弁おむすび": "Nori-bento rice ball",
+    "バゲット パストラミ＆カマンベール": "Baguette, pastrami and Camembert",
+    "具材で占う おは朝おむすび": "Ohaasa fortune-filling rice ball",
+    "山形県産つや姫おむすび 大山どりの炭火焼き": "Yamagata Tsuyahime rice ball, charcoal-grilled Oyama chicken",
+    "広島菜とちりめんの天タレおむすび": "Hiroshimana and chirimen rice ball with tempura sauce",
+    "豚ロースとんかつ弁当": "Pork-loin tonkatsu bento",
+    "長州どりのたれかつ丼 むね肉使用 温玉入り": "Choshu chicken tare-katsu bowl, breast meat, warm egg",
+    "盛りすぎ!プレミアムロールケーキ": "Overflowing premium roll cake",
+    "プライチキャンペーン: ファミマル 純連監修 濃厚みそラーメン・ふくちゃんラーメン監修 コクとキレの豚骨ラーメンのいずれか1個を買うと、サッポロ一番 純連札幌濃厚辛味噌ミニ1個無料": (
+        "BOGO: Junren miso ramen or Fukuchan tonkotsu, get Sapporo Ichiban mini free"
+    ),
+    "プライチキャンペーン: サントリー天然水550mlを1本買うと、ファミマル 伊右衛門 毎日すこやか濃い緑茶・濃いほうじ茶600mlのいずれか1本無料": (
+        "BOGO: Suntory natural water 550ml, get Iyemon green tea or hojicha"
+    ),
+    "プライチキャンペーン: ロッテ コアラのマーチ チョコを1個買うと、コアラのマーチ チョコ・いちごのいずれか1個無料": (
+        "BOGO: Lotte Koala's March chocolate, get chocolate or strawberry"
+    ),
+    "プライチキャンペーン: サントリー クラフトボス ラテ500mlを1本買うと、クラフトボス ミルクラテ500ml 1本無料（ホットは対象外）": (
+        "BOGO: Craft Boss latte 500ml, get a milk latte free"
+    ),
+    "プライチキャンペーン: ファミマル 6種の野菜旨辛味噌激辛・あさりキムチチゲうどん・だしの旨み 鴨だしそば 大盛のいずれか1個を買うと、マルちゃん ワンタン しょうゆ味・とんこつのいずれか1個無料（北海道はワンタンスープカレーも対象）": (
+        "BOGO: Famimaru spicy miso, kimchi udon or duck-dashi soba, get a wonton free"
+    ),
+    "プライチキャンペーン: アサヒ グリーンコーラ500ml・おいしい水 天然水 シンプルecoラベル600mlのいずれか1本を買うと、ウィルキンソン ドライジンジャエール アップル500ml 1本無料": (
+        "BOGO: Green Cola or eco-label water, get Wilkinson apple ginger ale"
+    ),
+    "プライチキャンペーン: 明治 プロビオヨーグルトR-1 The GOLD・The GREEK対象品のいずれか1個を買うと、R-1ドリンクタイプ・ヨーグルト対象品のいずれか1個無料（沖縄を除く）": (
+        "BOGO: Meiji R-1 The GOLD or The GREEK, get an R-1 free"
+    ),
+    "プライチキャンペーン: アサヒ 十六茶660ml・カルピス 濃いめ490ml・おいしい水 天然水 シンプルecoラベル600mlのいずれか1本を買うと、ほっとレモン480ml・ほっとゆず めぐりPlus480mlのいずれか1本無料": (
+        "BOGO: Jurokucha, Calpis or water, get hot lemon or yuzu"
+    ),
+    "プライチキャンペーン: カンロ まるごとしぼった果物のど飴りんご小袋・健康のど飴梅小袋・金のミルクキャンディ小袋のいずれか1袋を買うと、果物のど飴りんご小袋・健康のど飴梅小袋のいずれか1袋無料": (
+        "BOGO: Kanro fruit or milk throat candy, get another bag free"
+    ),
+    "プライチキャンペーン: ギンビス たべっ子水族館パウチを1袋買うと、同商品1袋無料": (
+        "BOGO: Ginbis Tabekko Suizokukan pouch, get another free"
+    ),
+    "プライチキャンペーン: サントリー クラフトボス ブラック500mlを1本買うと、クラフトボス 甘くないイタリアーノ500ml 1本無料（ホットは対象外）": (
+        "BOGO: Craft Boss black 500ml, get unsweetened Italiano free"
+    ),
+    "プライチキャンペーン: 不二家 モーニングマアム バニラ・ヨーグルトのいずれか1袋を買うと、同商品のいずれか1袋無料": (
+        "BOGO: Fujiya Morning Ma'am vanilla or yogurt, get another free"
+    ),
+    "プライチキャンペーン: 亀田製菓 技のこだ割りたまり醤油だれ・すんごい香ばしい無限エビ・パウダー250％ハッピーターンのいずれか1袋を買うと、パウダー250％ハッピーターン1袋無料": (
+        "BOGO: Kameda rice crackers, get Happy Turn 250% free"
+    ),
+    "プライチキャンペーン: 伊藤園 お～いお茶 濃い茶・緑茶600mlのいずれか1本を買うと、同商品のいずれか1本無料（ホット・冷凍飲料は対象外）": (
+        "BOGO: Ito En Oi Ocha dark tea or green tea 600ml, get another free"
+    ),
+    "プライチキャンペーン: 明治 きのこの山・たけのこの里・ロカボナッツアーモンドのポケットパックいずれか1個を買うと、きのこの山・たけのこの里のポケットパックいずれか1個無料": (
+        "BOGO: Meiji Kinoko no Yama or Takenoko no Sato, get another free"
+    ),
+    "プライチキャンペーン: エースコック タテロング 飲み干す一杯 ごま贅沢担担麺を1個買うと、スーパーカップミニ もやしみそラーメン1個無料": (
+        "BOGO: Acecook sesame tantanmen, get Super Cup mini miso ramen"
+    ),
+    "プライチキャンペーン: キリン イミューズ ヨーグルトテイスト・オフ・ホワイト ヨーグルトテイスト500mlのいずれか1本を買うと、同商品のいずれか1本無料": (
+        "BOGO: Kirin iMUSE yogurt drink 500ml, get another free"
+    ),
 }
 
 
@@ -1758,8 +1948,6 @@ def infer_english_context(product: dict[str, Any]) -> None:
         hints.append(
             "Yakisoba is a savory fried wheat-noodle dish, not buckwheat soba."
         )
-    if "増量" in name_ja:
-        hints.append("This is a bonus-size promotion sold at the regular listed price.")
     product["englishContext"] = "; ".join(dict.fromkeys(hints))
 
 
@@ -2310,10 +2498,6 @@ def tag_product(product: dict[str, Any], _keyword_contexts: dict[str, str]) -> N
         if signal.get("dealTag"):
             tags.add(signal["dealTag"])
 
-    if any(signal.get("dealTag") == "bogo" for signal in product.get("localSignals", [])):
-        product["englishContext"] = "Matched to a current buy-one-get-one campaign listing."
-    if "deal" in tags and "bogo" in tags:
-        product["englishContext"] = "A campaign offer rather than a standalone new-product listing."
     product["tags"] = sorted(tags)
 
 
@@ -2372,7 +2556,7 @@ def deal_product_from_setusoku_offer(offer: dict[str, Any]) -> dict[str, Any]:
     product["releaseDate"] = offer.get("releaseDate")
     product["sourceTiers"] = [source["tier"], "deal"]
     product["tags"] = ["bogo", "deal", "new"]
-    product["englishContext"] = "buy-one-get-one/free-item campaign listed by Setusoku; exact SKU detail may be broad"
+    product["englishContext"] = ""
     if offer.get("endDate"):
         product["timeGate"] = {"type": "deal", "label": f"Deal through {offer['endDate']}"}
     product["localSignals"] = [

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-09T12:14:20.105004+00:00",
-  "weekLabel": "Week of 9 Nov",
-  "intro": "8 events, 9 food picks, and 14 worth revisiting.",
+  "generatedAt": "2026-11-19T02:24:37.509729+00:00",
+  "weekLabel": "Week of 19 Nov",
+  "intro": "6 events, 3 food picks, and 14 worth revisiting.",
   "sources": [
     {
       "id": "penangtoday_events",
@@ -12,7 +12,7 @@
       "url": "https://penangtoday.my/topic/events/feed/",
       "ok": true,
       "status": 200,
-      "bytes": 12024,
+      "bytes": 12076,
       "itemCount": 10,
       "parser": "rss_items"
     },
@@ -24,8 +24,8 @@
       "url": "https://penangtoday.my/topic/food/feed/",
       "ok": true,
       "status": 200,
-      "bytes": 11842,
-      "itemCount": 10,
+      "bytes": 11889,
+      "itemCount": 4,
       "parser": "rss_items"
     },
     {
@@ -36,7 +36,7 @@
       "url": "https://hinbusdepot.com/events",
       "ok": true,
       "status": 200,
-      "bytes": 128879,
+      "bytes": 130472,
       "itemCount": 8,
       "parser": "hin_events_html"
     },
@@ -48,7 +48,7 @@
       "url": "https://thesmartlocal.my/new-cafes-restaurants-penang/",
       "ok": true,
       "status": 200,
-      "bytes": 600247,
+      "bytes": 602649,
       "itemCount": 5,
       "parser": "smartlocal_cafes_html"
     },
@@ -60,7 +60,7 @@
       "url": "https://georgetownfestival.com/",
       "ok": true,
       "status": 200,
-      "bytes": 148587,
+      "bytes": 148942,
       "itemCount": 4,
       "parser": "gtf_html"
     },
@@ -72,7 +72,7 @@
       "url": "https://georgetownfestival.com/programme/",
       "ok": true,
       "status": 200,
-      "bytes": 172746,
+      "bytes": 173117,
       "itemCount": 6,
       "parser": "gtf_html"
     },
@@ -84,8 +84,8 @@
       "url": "https://smartdory.com/",
       "ok": true,
       "status": 200,
-      "bytes": 92726,
-      "itemCount": 6,
+      "bytes": 92776,
+      "itemCount": 5,
       "parser": "wordpress_home_html"
     },
     {
@@ -96,7 +96,7 @@
       "url": "https://penang.chinapress.com.my/category/%e5%90%83%e5%96%9d%e7%8e%a9%e4%b9%90/",
       "ok": true,
       "status": 200,
-      "bytes": 75435,
+      "bytes": 74761,
       "itemCount": 0,
       "parser": "chinapress_category_html"
     },
@@ -120,8 +120,8 @@
       "url": "https://penanghyperlocal.com/feed/",
       "ok": true,
       "status": 200,
-      "bytes": 70857,
-      "itemCount": 2,
+      "bytes": 80337,
+      "itemCount": 3,
       "parser": "rss_items"
     },
     {
@@ -132,8 +132,8 @@
       "url": "https://www.buletinmutiara.com/feed/",
       "ok": true,
       "status": 200,
-      "bytes": 27338,
-      "itemCount": 3,
+      "bytes": 27408,
+      "itemCount": 2,
       "parser": "rss_items"
     },
     {
@@ -144,12 +144,38 @@
       "url": "https://penangfoodie.com/",
       "ok": true,
       "status": 200,
-      "bytes": 209347,
+      "bytes": 209394,
       "itemCount": 10,
       "parser": "penangfoodie_home_html"
     }
   ],
   "items": [
+    {
+      "id": "event-zinister-business-brings-192-zines-from-eight-co-037c43b2c2",
+      "kind": "event",
+      "title": "Zinister Business brings 192 zines from eight countries to Hin Bus Depot",
+      "summary": "The Mee Myself and I zine, from the author, is there to look through at the exhibition and the shop. Zinister Business will run from 14 to 29 November at Hin Residency Space in Hin Bus Depot, George Town, with 192 zines on show, 18 of them from outside Malaysia. The open call drew submissions from Australia, Belarus, Ho…",
+      "detail": "The Mee Myself and I zine, from the author, is there to look through at the exhibition and the shop. Zinister Business will run from 14 to 29 November at Hin Residency Space in Hin Bus Depot, George Town, with 192 zines on show, 18 of them from outside Malaysia. The open call drew submissions from Australia, Belarus, Hong Kong, Indonesia, the Philippines, Singapore, Taiwan and Thailand. The exhibition is organised by 31A Dept Store, […]",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-29",
+      "dateLabel": "Ongoing · until 29 Nov",
+      "area": "Penang",
+      "imageUrl": "https://penangtoday.my/ipsostuh/thesun-zinister-zines.jpg",
+      "sourceUrl": "https://penangtoday.my/art/10429/zinister-business-brings-192-zines-from-eight-countries-to-hin-bus-depot/",
+      "sourceName": "PenangToday Events",
+      "sourceId": "penangtoday_events",
+      "category": "Events",
+      "publishedAt": "Sat, 14 Nov 2026 06:07:07 +0000",
+      "topics": [
+        "literary",
+        "culture"
+      ],
+      "interest": [
+        "literary",
+        "culture"
+      ],
+      "interestScore": 120
+    },
     {
       "id": "event-zinister-business-a-zine-exhibition-b4e7d69375",
       "kind": "event",
@@ -158,7 +184,7 @@
       "detail": "The Mee Myself and I zine, from the author, is there to look through at the exhibition and the shop. Exhibition . Talks . Workshops 14 - 29 November 2026 Hin Bus Depot Residency Space Viewing Hours: 12:00pm - 7:00pm (Fri) 10:00am - 7:00pm (Sat & Sun)",
       "startDate": "2026-11-14",
       "endDate": "2026-11-29",
-      "dateLabel": "14–29 Nov · Hin Bus Depot",
+      "dateLabel": "Ongoing · until 29 Nov · Hin Bus Depot",
       "area": "George Town",
       "imageUrl": "https://img1.wsimg.com/isteam/ip/f698e6ee-d67f-4c29-9e6e-5b6bacd23004/Zinister%20Business_A%20Zine%20Exhibition_Hin%20Bus%20De.png/:/rs=w:1095,cg:true,m",
       "sourceUrl": "https://www.instagram.com/31adeptstore/",
@@ -176,90 +202,41 @@
       "interestScore": 120
     },
     {
-      "id": "event-20th-battle-of-the-chefs-opens-with-penang-food--3ef6c7b714",
+      "id": "event-poetic-choreographies-dance-poetry-of-resilience-3af7705a1a",
       "kind": "event",
-      "title": "20TH Battle Of The Chefs Opens With Penang Food Heritage In Focus",
-      "summary": "Penang’s food culture sits at the centre of the state’s tourism appeal, and the 20th Battle of the Chefs carries that message to cooks from Malaysia and abroad. The competition opened with a call to protect traditional r…",
-      "detail": "Penang’s food culture sits at the centre of the state’s tourism appeal, and the 20th Battle of the Chefs carries that message to cooks from Malaysia and abroad. The competition opened with a call to protect traditional recipes while raising professional standards. Wong Hon Wai, Penang State EXCO for Tourism and Creative Economy, said the […]",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Date TBA · Penang",
-      "area": "Penang",
-      "imageUrl": "https://penangtoday.my/ipsostuh/IMG_20261022_104817.jpg",
-      "sourceUrl": "https://penangtoday.my/news/10043/20th-battle-of-the-chefs-opens-with-penang-food-heritage-in-focus/",
-      "sourceName": "PenangToday Events",
-      "sourceId": "penangtoday_events",
-      "category": "Events",
-      "publishedAt": "Thu, 22 Oct 2026 05:51:27 +0000",
-      "topics": [
-        "food",
-        "culture"
-      ],
-      "interest": [
-        "food",
-        "culture"
-      ],
-      "interestScore": 80
-    },
-    {
-      "id": "event-beyond-festivities-penang-jom-jom-deepavali-carn-9b50281a93",
-      "kind": "event",
-      "title": "Beyond Festivities, Penang Jom Jom Deepavali Carnival Shines Spotlight On Small Businesses",
-      "summary": "A ten-day Deepavali carnival in Bayan Lepas has turned a festive marketplace into a launch pad for small traders, with nearly all of its vendors selling at such an event for the first time. The Penang Jom Jom Deepavali C…",
-      "detail": "A ten-day Deepavali carnival in Bayan Lepas has turned a festive marketplace into a launch pad for small traders, with nearly all of its vendors selling at such an event for the first time. The Penang Jom Jom Deepavali Carnival 2026 features about 45 stalls, and close to 95 per cent of the traders behind […]",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Date TBA · Penang",
-      "area": "Penang",
-      "imageUrl": "https://penangtoday.my/ipsostuh/source-bernama-jom-jom-deepavali-carnival.jpg",
-      "sourceUrl": "https://penangtoday.my/business/10213/beyond-festivities-penang-jom-jom-deepavali-carnival-shines-spotlight-on-small-businesses/",
-      "sourceName": "PenangToday Events",
-      "sourceId": "penangtoday_events",
-      "category": "Events",
-      "publishedAt": "Mon, 02 Nov 2026 01:15:17 +0000",
-      "topics": [
-        "festival"
-      ],
-      "interest": [
-        "festival"
-      ],
-      "interestScore": 72
-    },
-    {
-      "id": "event-penang-cm-at-micci-deepavali-hamper-giveaway-c086ac12e6",
-      "kind": "event",
-      "title": "Penang CM at MICCI Deepavali hamper giveaway",
-      "summary": "Penang Chief Minister YAB Chow Kon Yeow made time to join the upcoming Deepavali festival at a hamper presentation ceremony organised by the Malaysian Indian Chamber of Commerce and Industry (MICCI), Penang Chapter, rece…",
-      "detail": "Penang Chief Minister YAB Chow Kon Yeow made time to join the upcoming Deepavali festival at a hamper presentation ceremony organised by the Malaysian Indian Chamber of Commerce and Industry (MICCI), Penang Chapter, recently. Also present at the event were State Executive Councillor for Housing and Environment YB Sundrarajoo Somu, Penang Mayor Dato’ A. Rajendran, […] The post Penang CM at MICCI Deepavali hamper giveaway appeared first on Penang Hyperlocal .",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Date TBA · Penang",
-      "area": "Penang",
-      "imageUrl": "https://penanghyperlocal.com/wp-content/uploads/2026/11/Cm-2.jpg",
-      "sourceUrl": "https://penanghyperlocal.com/penang-cm-at-micci-deepavali-hamper-giveaway/",
-      "sourceName": "Penang Hyperlocal",
-      "sourceId": "penang_hyperlocal",
-      "category": "Events",
-      "publishedAt": "Tue, 03 Nov 2026 21:31:12 +0000",
-      "topics": [
-        "festival"
-      ],
-      "interest": [
-        "festival"
-      ],
-      "interestScore": 72
-    },
-    {
-      "id": "event-how-long-have-you-been-here-a-solo-exhibition-by-e730548bd7",
-      "kind": "event",
-      "title": "How Long Have You Been Here (A Solo Exhibition by Hoo Fan Chon)",
-      "summary": "3 October - 15 November 2026 Hin Bus Depot Gallery Viewing Hours: 12:00pm - 7:00pm (Mon-Fri) 10:00am - 7:00pm (Sat & Sun)",
-      "detail": "3 October - 15 November 2026 Hin Bus Depot Gallery Viewing Hours: 12:00pm - 7:00pm (Mon-Fri) 10:00am - 7:00pm (Sat & Sun)",
-      "startDate": "2026-10-03",
-      "endDate": "2026-11-15",
-      "dateLabel": "Ongoing · until 15 Nov · Hin Bus Depot",
+      "title": "Poetic Choreographies (Dance Poetry of Resilience)",
+      "summary": "24 November 2026 Dabke Dance Workshop 8:00pm - 9:45pm by Majdi Karakra By donation: RM35 per person 24 - 27 November 2026 Poetic Choreographies Creative Process 10:00am - 4:00pm A collaborative movement work by Poetic Ch…",
+      "detail": "24 November 2026 Dabke Dance Workshop 8:00pm - 9:45pm by Majdi Karakra By donation: RM35 per person 24 - 27 November 2026 Poetic Choreographies Creative Process 10:00am - 4:00pm A collaborative movement work by Poetic Choreographies artists, inspired by Revolution on the Wall of My Mouth, presented at the GTLF Fringe Event.",
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-27",
+      "dateLabel": "24–27 Nov · Hin Bus Depot",
       "area": "George Town",
-      "imageUrl": "https://img1.wsimg.com/isteam/ip/f698e6ee-d67f-4c29-9e6e-5b6bacd23004/How%20Long%20Have%20You%20Been%20Here_A%20Solo%20Exhibitionn.jpg/:/rs=w:1095,cg:true,m",
+      "imageUrl": "https://img1.wsimg.com/isteam/ip/f698e6ee-d67f-4c29-9e6e-5b6bacd23004/Poetic%20Choreographies_.jpeg/:/rs=w:1095,cg:true,m",
+      "sourceUrl": "https://www.instagram.com/p/Dfqy0vmpq7Q/",
+      "sourceName": "Hin Bus Depot",
+      "sourceId": "hin_bus_depot",
+      "category": "Arts",
+      "topics": [
+        "literary",
+        "culture"
+      ],
+      "interest": [
+        "literary",
+        "culture"
+      ],
+      "interestScore": 92
+    },
+    {
+      "id": "event-thread-harbour-group-exhibition-1add471bc5",
+      "kind": "event",
+      "title": "Thread & Harbour [Group Exhibition]",
+      "summary": "20 November - 27 December 2026 Hin Bus Depot Gallery Viewing Hours: 12:00pm - 7:00pm (Mon-Fri) 10:00am - 7:00pm (Sat & Sun)",
+      "detail": "20 November - 27 December 2026 Hin Bus Depot Gallery Viewing Hours: 12:00pm - 7:00pm (Mon-Fri) 10:00am - 7:00pm (Sat & Sun)",
+      "startDate": "2026-11-20",
+      "endDate": "2026-12-27",
+      "dateLabel": "20 Nov – 27 Dec · Hin Bus Depot",
+      "area": "George Town",
+      "imageUrl": "https://img1.wsimg.com/isteam/ip/f698e6ee-d67f-4c29-9e6e-5b6bacd23004/Threads%20%26%20Harbour_Compressed.png/:/rs=w:1095,cg:true,m",
       "sourceUrl": "https://hinbusdepot.com/events",
       "sourceName": "Hin Bus Depot",
       "sourceId": "hin_bus_depot",
@@ -273,17 +250,17 @@
       "interestScore": 68
     },
     {
-      "id": "event-group-exhibition-thread-harbour-094e42cf98",
+      "id": "event-between-thread-harbour-in-conversations-with-art-d8e4818305",
       "kind": "event",
-      "title": "[Group Exhibition] Thread & Harbour",
-      "summary": "20 November - 27 December 2026 Hin Bus Depot Gallery Viewing Hours: 12:00pm - 7:00pm (Mon-Fri) 10:00am - 7:00pm (Sat & Sun)",
-      "detail": "20 November - 27 December 2026 Hin Bus Depot Gallery Viewing Hours: 12:00pm - 7:00pm (Mon-Fri) 10:00am - 7:00pm (Sat & Sun)",
-      "startDate": "2026-11-20",
-      "endDate": "2026-12-27",
-      "dateLabel": "20 Nov – 27 Dec · Hin Bus Depot",
+      "title": "Between Thread & Harbour [In Conversations with Artists]",
+      "summary": "Saturday, 21 November 2026 6:00pm - 7:30pm Hin Bus Depot Gallery Free entry. All are welcome!",
+      "detail": "Saturday, 21 November 2026 6:00pm - 7:30pm Hin Bus Depot Gallery Free entry. All are welcome!",
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-21",
+      "dateLabel": "21 Nov · Hin Bus Depot",
       "area": "George Town",
-      "imageUrl": "https://img1.wsimg.com/isteam/ip/f698e6ee-d67f-4c29-9e6e-5b6bacd23004/Thread%20%26%20Harbour_Hin%20Bus%20Depot-fcc2193.jpg/:/rs=w:1095,cg:true,m",
-      "sourceUrl": "https://hinbusdepot.com/events",
+      "imageUrl": "https://img1.wsimg.com/isteam/ip/f698e6ee-d67f-4c29-9e6e-5b6bacd23004/Sharing%20Session_Thread%20%26%20Harbour_Hin%20B-8dcc573.png/:/rs=w:1095,cg:true,m",
+      "sourceUrl": "https://www.instagram.com/p/Df1EAP1BaN5/",
       "sourceName": "Hin Bus Depot",
       "sourceId": "hin_bus_depot",
       "category": "Arts",
@@ -314,42 +291,6 @@
       "topics": [],
       "interest": [],
       "interestScore": 44
-    },
-    {
-      "id": "event-ai-203ebcf41b",
-      "kind": "event",
-      "title": "AI不能取代记者现场观察 首长：媒体须坚守新闻真实性",
-      "summary": "槟州首席部长曹观友指出，人工智能（AI）时代的来临，并不意味着记者的专业要求可以降低，反而更考验媒体工作者的判断力、核查能力及现场观察能力，以确保新闻内容准确，维护媒体公信力。 他认为，媒体工作不应局限于记者会或活动现场的新闻报道，更应进一步消化和分析新闻内容，结合自身观察，通过新闻分析及专栏评论等方式，从不同角度探讨公共课题，让公众更深入了解政府政策及其背后的原因与影响。 他说，报章言论版是重要的公共讨论平台，尤其涉及政府政策及民生课…",
-      "detail": "槟州首席部长曹观友指出，人工智能（AI）时代的来临，并不意味着记者的专业要求可以降低，反而更考验媒体工作者的判断力、核查能力及现场观察能力，以确保新闻内容准确，维护媒体公信力。 他认为，媒体工作不应局限于记者会或活动现场的新闻报道，更应进一步消化和分析新闻内容，结合自身观察，通过新闻分析及专栏评论等方式，从不同角度探讨公共课题，让公众更深入了解政府政策及其背后的原因与影响。 他说，报章言论版是重要的公共讨论平台，尤其涉及政府政策及民生课题时，媒体的深入分析有助于推动社会讨论，让公众全面了解相关议题。 曹观友是出席北马记者职工会成立70周年纪念晚宴致词时指出，随着社交媒体普及及AI技术发展，新闻生成与传播的速度越来越快，但AI并非万能，若过度依赖，可能出现图片设计失误、翻译错误及不实信息等问题。 “AI可以提升工作效率，但不能取代记者到现场观察、采访，以及对事件作出理解和判断的能力。” 他也以槟州议会直播为例，说明科技传播仍存在局限。他指出，槟州议会直播主要采用单一镜头，无法全面呈现议会厅内的情况，因此曾出现媒体根据直播画面报道议员在场聆听，实际上有关议员并未出席的情况。 他说，这也说明记者不能单纯依赖直播画面或科技提供的信息，必须通过现场观察及核实，确保报道准确。 【肯定北马记者职工会贡献】 另一方面，曹观友肯定北马记者职工会70年来维护报人权益、改善工作环境及团结新闻从业员所作出的贡献，并希望该会继续发挥桥梁作用，推动媒体行业健康发展。 他也感谢媒体长期以来对他及州政府工作的支持，并强调媒体与政府之间应保持良好沟通，让媒体提出的问题获得政府正视与回应，进而推动实际改善。 曹观友也拨款1万令吉、大山脚国会议员沈志强拨款5000令吉及以及槟州行政议员黄汉伟拨款7000令吉给予该会作为活动基金。 【连毅勇：职工会续捍卫报人权益】 北马记者职工会会长拿督连毅勇致词时指出，该会成立",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Date TBA · Penang",
-      "area": "Penang",
-      "imageUrl": "",
-      "sourceUrl": "https://www.buletinmutiara.com/ai%e4%b8%8d%e8%83%bd%e5%8f%96%e4%bb%a3%e8%ae%b0%e8%80%85/",
-      "sourceName": "Buletin Mutiara",
-      "sourceId": "buletin_mutiara",
-      "category": "Events",
-      "publishedAt": "Sat, 07 Nov 2026 13:21:47 +0000",
-      "topics": [],
-      "interest": [],
-      "interestScore": 40
-    },
-    {
-      "id": "food-kung-bros-collectors-market-969604c5e8",
-      "kind": "food",
-      "title": "Kung Bros Collectors Market",
-      "summary": "Saturday 14 November 2026 Deck & Lawn, Hin Bus Depot 11:00am - 5:00pm Free entry for all!",
-      "detail": "Saturday 14 November 2026 Deck & Lawn, Hin Bus Depot 11:00am - 5:00pm Free entry for all!",
-      "startDate": "2026-11-14",
-      "endDate": "2026-11-14",
-      "dateLabel": "14 Nov · Hin Bus Depot",
-      "area": "George Town",
-      "imageUrl": "https://img1.wsimg.com/isteam/ip/f698e6ee-d67f-4c29-9e6e-5b6bacd23004/SnapInsta.to_859611275_17980316535129380_54972.jpg/:/rs=w:1095,cg:true,m",
-      "sourceUrl": "https://www.instagram.com/kung.bros.collectors.market/?hl=en",
-      "sourceName": "Hin Bus Depot",
-      "sourceId": "hin_bus_depot",
-      "category": "Markets"
     },
     {
       "id": "food-the-makers-market-ea16ed96e0",
@@ -384,40 +325,6 @@
       "category": "Markets"
     },
     {
-      "id": "food-aliyaa-brings-premium-sri-lankan-dining-to-georg-cc6346073b",
-      "kind": "food",
-      "title": "Aliyaa Brings Premium Sri Lankan Dining to George Town’s Heritage Enclave",
-      "summary": "Mention Sri Lankan food to most Penang diners, and the response is often a pause. Fried rice, maybe. Curry, definitely. Beyond that, the cuisine remains something of a blank space on the local dining map, overshadowed by…",
-      "detail": "Mention Sri Lankan food to most Penang diners, and the response is often a pause. Fried rice, maybe. Curry, definitely. Beyond that, the cuisine remains something of a blank space on the local dining map, overshadowed by its louder, more familiar neighbours from South India. Aliyaa is betting that this is about to change. The […]",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Recently · Penang",
-      "area": "Penang",
-      "imageUrl": "https://penangtoday.my/ipsostuh/IMG_20260923_195637.jpg",
-      "sourceUrl": "https://penangtoday.my/featured/9925/aliyaa-brings-premium-sri-lankan-dining-to-george-towns-heritage-enclave/",
-      "sourceName": "PenangToday Food",
-      "sourceId": "penangtoday_food",
-      "category": "Food",
-      "publishedAt": "Sat, 17 Oct 2026 09:35:16 +0000"
-    },
-    {
-      "id": "food-gurney-food-complex-gets-rm455-055-upgrade-after-facaf015f9",
-      "kind": "food",
-      "title": "Gurney Food Complex Gets RM455,055 Upgrade After 40 Years",
-      "summary": "The Kompleks Makanan Persiaran Gurney has completed a RM455,055 upgrade funded by the Ministry of Housing and Local Government (KPKT), roughly 40 years after the food complex opened. Works ran for five months this year, …",
-      "detail": "The Kompleks Makanan Persiaran Gurney has completed a RM455,055 upgrade funded by the Ministry of Housing and Local Government (KPKT), roughly 40 years after the food complex opened. Works ran for five months this year, from 1 May to 30 September, and were handled by the Penang Island City Council (MBPP), Penang Property Talk reported. […]",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Recently · Penang",
-      "area": "Penang",
-      "imageUrl": "https://penangtoday.my/ipsostuh/source-buletinmutiara-gurney-food-complex-refresh.jpg",
-      "sourceUrl": "https://penangtoday.my/news/10076/gurney-food-complex-gets-rm455055-upgrade-after-40-years/",
-      "sourceName": "PenangToday Food",
-      "sourceId": "penangtoday_food",
-      "category": "Food",
-      "publishedAt": "Sat, 24 Oct 2026 09:02:49 +0000"
-    },
-    {
       "id": "food-hin-weekend-markets-54f3fd0d38",
       "kind": "food",
       "title": "Hin Weekend Markets",
@@ -432,57 +339,6 @@
       "sourceName": "Hin Bus Depot",
       "sourceId": "hin_bus_depot",
       "category": "Markets"
-    },
-    {
-      "id": "food-k-drama-star-lee-junho-falls-for-nasi-lemak-and--c69ae25e1a",
-      "kind": "food",
-      "title": "K-Drama Star Lee Junho Falls For Nasi Lemak And Roti Tisu During KL Visit",
-      "summary": "South Korean singer-actor Lee Junho, 36, has named nasi lemak and roti tisu as the dishes he enjoyed most during his stay in Kuala Lumpur. The star of Typhoon Family said he tried both during the trip, according to NST, …",
-      "detail": "South Korean singer-actor Lee Junho, 36, has named nasi lemak and roti tisu as the dishes he enjoyed most during his stay in Kuala Lumpur. The star of Typhoon Family said he tried both during the trip, according to NST, and that the flatbread left the deeper impression of the two. “Yesterday, I had the […]",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Recently · Penang",
-      "area": "Penang",
-      "imageUrl": "https://penangtoday.my/ipsostuh/source-nst-lee-junho-nasi-lemak.jpg",
-      "sourceUrl": "https://penangtoday.my/news/10100/k-drama-star-lee-junho-falls-for-nasi-lemak-and-roti-tisu-during-kl-visit/",
-      "sourceName": "PenangToday Food",
-      "sourceId": "penangtoday_food",
-      "category": "Food",
-      "publishedAt": "Mon, 26 Oct 2026 02:38:24 +0000"
-    },
-    {
-      "id": "food-riz-ahmed-gained-weight-on-the-penang-shoot-and--7aa1076b46",
-      "kind": "food",
-      "title": "Riz Ahmed gained weight on the Penang shoot and has no regrets about the food",
-      "summary": "British actor Riz Ahmed has said he ate so well during the shoot in Penang that his costumes had to be refitted, and that he has no regrets about any of it, Malay Mail reported. The Emmy-winning actor, 43, made the admis…",
-      "detail": "British actor Riz Ahmed has said he ate so well during the shoot in Penang that his costumes had to be refitted, and that he has no regrets about any of it, Malay Mail reported. The Emmy-winning actor, 43, made the admission on the Dish from Waitrose podcast, hosted by broadcaster Nick Grimshaw and Michelin-starred […]",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Recently · Penang",
-      "area": "Penang",
-      "imageUrl": "https://penangtoday.my/ipsostuh/source-hype-riz-ahmed.jpg",
-      "sourceUrl": "https://penangtoday.my/news/10352/riz-ahmed-gained-weight-on-the-penang-shoot-and-has-no-regrets-about-the-food/",
-      "sourceName": "PenangToday Food",
-      "sourceId": "penangtoday_food",
-      "category": "Food",
-      "publishedAt": "Mon, 09 Nov 2026 01:45:21 +0000"
-    },
-    {
-      "id": "food-two-festivals-one-plate-penang-s-vegetarian-food-3668713088",
-      "kind": "food",
-      "title": "Two Festivals, One Plate: Penang’s Vegetarian Food Culture In The Spotlight",
-      "summary": "Penang’s food shops went meat-free for nine days this month, and two faiths did it at once. The Nine Emperor Gods Festival and Navarathiri ran side by side across the state, each asking devotees to give up meat for the d…",
-      "detail": "Penang’s food shops went meat-free for nine days this month, and two faiths did it at once. The Nine Emperor Gods Festival and Navarathiri ran side by side across the state, each asking devotees to give up meat for the duration. The Nine Emperor Gods Festival was observed by the Chinese community from 10 to […]",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Recently · Penang",
-      "area": "Penang",
-      "imageUrl": "https://penangtoday.my/ipsostuh/source-thesun-nine-emperor-veg.jpg",
-      "sourceUrl": "https://penangtoday.my/news/9996/two-festivals-one-plate-penangs-vegetarian-food-culture-in-the-spotlight/",
-      "sourceName": "PenangToday Food",
-      "sourceId": "penangtoday_food",
-      "category": "Food",
-      "publishedAt": "Tue, 20 Oct 2026 05:52:34 +0000"
     },
     {
       "id": "revisit-10-best-bars-speakeasy-you-must-visit-in-penang-d4e5894396",
@@ -558,7 +414,7 @@
       "endDate": null,
       "dateLabel": "Worth a revisit · Penang",
       "area": "Penang",
-      "imageUrl": "https://penangfoodie.sgp1.digitaloceanspaces.com/2026/01/cafe-2026-1.png",
+      "imageUrl": "",
       "sourceUrl": "https://penangfoodie.com/26-best-cafes-in-penang-that-deserve-a-spot-on-your-feed-2026-edition/",
       "sourceName": "Penang Foodie",
       "sourceId": "penang_foodie",
@@ -597,22 +453,6 @@
       "category": "Food"
     },
     {
-      "id": "revisit-9-places-for-sandwiches-in-penang-from-bagels-to-5ab5b9a686",
-      "kind": "revisit",
-      "title": "9 Places for Sandwiches in Penang, From Bagels to Sando",
-      "summary": "Local food write-up from SmartDory.",
-      "detail": "",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Worth a revisit · Penang",
-      "area": "Penang",
-      "imageUrl": "",
-      "sourceUrl": "https://smartdory.com/2026/09/sandwiches-in-penang/",
-      "sourceName": "SmartDory",
-      "sourceId": "smartdory",
-      "category": "Food"
-    },
-    {
       "id": "revisit-cake-cafes-penang-551df242c2",
       "kind": "revisit",
       "title": "Cake Cafes Penang",
@@ -629,6 +469,55 @@
       "category": "Food"
     },
     {
+      "id": "revisit-e-o-buffet-lunch-at-sarkies-is-this-penang-s-bes-406660fc68",
+      "kind": "revisit",
+      "title": "E&O Buffet Lunch at Sarkies | Is This Penang’s Best Buffet?",
+      "summary": "Local food write-up from SmartDory.",
+      "detail": "",
+      "startDate": null,
+      "endDate": null,
+      "dateLabel": "Worth a revisit · Penang",
+      "area": "Penang",
+      "imageUrl": "",
+      "sourceUrl": "https://smartdory.com/2021/12/eo-buffet-lunch-at-sarkies-restaurant/",
+      "sourceName": "SmartDory",
+      "sourceId": "smartdory",
+      "category": "Food"
+    },
+    {
+      "id": "revisit-feringgi-grill-keeps-michelin-selection-for-fift-43c57b9861",
+      "kind": "revisit",
+      "title": "Feringgi Grill keeps MICHELIN selection for fifth straight year",
+      "summary": "Feringgi Grill has been selected for the MICHELIN Guide Kuala Lumpur and Penang 2027, the fifth consecutive edition to list the restaurant. Shangri-La Rasa Sayang said the grill room, which opened in 1973, has held a pla…",
+      "detail": "Feringgi Grill has been selected for the MICHELIN Guide Kuala Lumpur and Penang 2027, the fifth consecutive edition to list the restaurant. Shangri-La Rasa Sayang said the grill room, which opened in 1973, has held a place in the guide since its first Malaysian edition in 2023. The selection letter was co-signed by Gwendal Poullennec, […]",
+      "startDate": null,
+      "endDate": null,
+      "dateLabel": "Worth a revisit · Penang",
+      "area": "Penang",
+      "imageUrl": "https://penangtoday.my/ipsostuh/source-feringgi-michelin-2027-b-lobby.jpg",
+      "sourceUrl": "https://penangtoday.my/news/10476/feringgi-grill-keeps-michelin-selection-for-fifth-straight-year/",
+      "sourceName": "PenangToday Food",
+      "sourceId": "penangtoday_food",
+      "category": "Food",
+      "publishedAt": "Tue, 17 Nov 2026 05:04:27 +0000"
+    },
+    {
+      "id": "revisit-is-there-indian-nasi-lemak-in-penang-skip-the-fo-d96f66acff",
+      "kind": "revisit",
+      "title": "Is There Indian Nasi Lemak in Penang? Skip the FOMO and Head to Queen Street",
+      "summary": "Local food write-up from SmartDory.",
+      "detail": "",
+      "startDate": null,
+      "endDate": null,
+      "dateLabel": "Worth a revisit · Penang",
+      "area": "Penang",
+      "imageUrl": "",
+      "sourceUrl": "https://smartdory.com/2026/11/indian-nasi-lemak-penang-abu-chapati/",
+      "sourceName": "SmartDory",
+      "sourceId": "smartdory",
+      "category": "Food"
+    },
+    {
       "id": "revisit-penang-avatar-secret-garden-night-park-0319d87ea9",
       "kind": "revisit",
       "title": "Penang Avatar Secret Garden 阿凡达神秘花园 Night Park",
@@ -640,22 +529,6 @@
       "area": "Penang",
       "imageUrl": "",
       "sourceUrl": "https://smartdory.com/2017/06/penang-avatar-secret-garden-night-park/",
-      "sourceName": "SmartDory",
-      "sourceId": "smartdory",
-      "category": "Food"
-    },
-    {
-      "id": "revisit-rm4-duck-meat-koay-teow-th-ng-at-mayloon-caf-pen-8cc64732cf",
-      "kind": "revisit",
-      "title": "RM4 Duck Meat Koay Teow Th’ng at Mayloon Café, Penang",
-      "summary": "Local food write-up from SmartDory.",
-      "detail": "",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Worth a revisit · Penang",
-      "area": "Penang",
-      "imageUrl": "",
-      "sourceUrl": "https://smartdory.com/2026/10/rm4-duck-meat-koay-teow-thng-penang/",
       "sourceName": "SmartDory",
       "sourceId": "smartdory",
       "category": "Food"
@@ -691,30 +564,15 @@
       "sourceName": "SmartDory",
       "sourceId": "smartdory",
       "category": "Food"
-    },
-    {
-      "id": "revisit-yonny-at-gurney-plaza-penang-8d78d5dd12",
-      "kind": "revisit",
-      "title": "YONNY 鱼你 at Gurney Plaza, Penang",
-      "summary": "Local food write-up from SmartDory.",
-      "detail": "",
-      "startDate": null,
-      "endDate": null,
-      "dateLabel": "Worth a revisit · Penang",
-      "area": "Penang",
-      "imageUrl": "",
-      "sourceUrl": "https://smartdory.com/2026/10/yonny-%e9%b1%bc%e4%bd%a0-at-gurney-plaza-penang/",
-      "sourceName": "SmartDory",
-      "sourceId": "smartdory",
-      "category": "Food"
     }
   ],
   "warnings": [
     "fetch failed for mypenang_events (status=404)",
-    "dropped 5 corporate/institutional PR item(s)",
+    "dropped 2 corporate/institutional PR item(s)",
     "dropped 5 food opening(s) older than ~2 months",
-    "dropped 4 past-tense event recap(s)",
-    "dropped 10 ended dated item(s) (endDate before today)",
+    "dropped 8 past-tense event recap(s)",
+    "dropped 9 ended dated item(s) (endDate before today)",
+    "dropped 1 industry/trade event(s) from consumer feed",
     "applied 1 editorial note(s)"
   ]
 }
