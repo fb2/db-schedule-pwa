@@ -1,12 +1,12 @@
-const CACHE_NAME = "movie-shelf-v18";
+const CACHE_NAME = "movie-shelf-v19";
 const ASSETS = [
   "./",
   "./index.html",
-  "./styles.css?v=18",
-  "./app.js?v=18",
-  "./movies.js?v=18",
-  "./trivia.js?v=18",
-  "./quiz.js?v=18",
+  "./styles.css?v=19",
+  "./app.js?v=19",
+  "./movies.js?v=19",
+  "./trivia.js?v=19",
+  "./quiz.js?v=19",
   "./manifest.webmanifest",
   "./icon.svg",
 ];
